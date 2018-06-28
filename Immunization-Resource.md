@@ -1,0 +1,1 @@
+This profile builds on [Immunization](http://hl7.org/fhir/STU3/immunization.html).
