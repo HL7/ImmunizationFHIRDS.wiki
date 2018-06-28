@@ -13,6 +13,7 @@ Parameters
 | IN | assessmentDate | 1..1 | [date](http://build.fhir.org/datatypes.html#date) |  The date on which to assess the forecast | 
 | IN | patient | 1..1 | [Patient](Patient-Resource) | Patient information (only gender and birthDate) | 
 | IN | immunization | 0..* | [Immunization](Immunization-Resource) | Patient immunization history | 
+| IN | observation | 0..* | [Observation](Observation-Resource) | Observation (lab or flags) | 
 | OUT | evaluation | 0..* | [Immunization Evaluation](Immunization-Evaluation) | Immunization evaluation |
 | OUT | recommendation | 1..1 | [Immunization Recommendation](Immunization-Recommendation-Resource)  | Patient immunization history |
 
