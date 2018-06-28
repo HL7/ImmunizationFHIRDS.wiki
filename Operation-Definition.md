@@ -4,10 +4,9 @@ OPERATION: CDS-Immunization Forecast
 
 This is a Clinicial Decision Support Immunization Forecast Request operation. It provides a standardized request and response interfaces to Immunization Forecasters.
 
-| USE  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Use | Name | Cardinality | Type | Binding | Documentation | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| IN | assessmentDate | 1..1 | date |  | The date on which to assess the forecast | 
 
 URL: [base]/Parameters/$cds-immunization-forecast
 
