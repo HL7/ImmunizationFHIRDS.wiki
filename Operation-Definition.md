@@ -19,6 +19,7 @@ Parameters
 
 * Contraindications
 * Immunity
+* (Research) Perhaps need a way indicate which "observations" (Contraindications/Immunity) were not considered during evaluation/forecast. (Consider, meaning that it was considered whether or not it effects the schedule.) Good to ask the CDS work group. 
 
 Might be able to do these through observations. 
 
