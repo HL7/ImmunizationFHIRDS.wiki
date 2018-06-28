@@ -8,9 +8,9 @@ URL: [base]/Parameters/$cds-immunization-forecast
 
 Parameters
 
-| Use | Name | Cardinality | Type | Binding | Documentation | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| IN | assessmentDate | 1..1 | date |  | The date on which to assess the forecast | 
-| IN | patient | 1..1 | [Patient](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-patient.html) |  | Patient information (only gender and birthDate) | 
-| IN | immunization | 0..* | [Immunization](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunization.html) |  | Patient immunization history | 
-| OUT | recommendation | 1..1 | [ImmunizationRecommendation](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunizationrecommendation.html) |  | Patient immunization history
+| Use | Name | Cardinality | Type | Documentation | 
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| IN | assessmentDate | 1..1 | date |  The date on which to assess the forecast | 
+| IN | patient | 1..1 | [Patient](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-patient.html) | Patient information (only gender and birthDate) | 
+| IN | immunization | 0..* | [Immunization](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunization.html) | Patient immunization history | 
+| OUT | recommendation | 1..1 | [ImmunizationRecommendation](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunizationrecommendation.html)  | Patient immunization history
