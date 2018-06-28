@@ -22,3 +22,5 @@ The structure is derived from [Patient](http://hl7.org/fhir/STU3/patient.html)
 ## Discussion Items
 
 Choice to make: Send the patient object or just define the operation to have birth date and gender? 
+
+Discussion: It's probably best to keep it as a Patient resource since all the other parameters are dependent on a reference to this resource. 
