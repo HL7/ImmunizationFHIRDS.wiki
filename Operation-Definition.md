@@ -19,3 +19,5 @@ Parameters
 
 * Contraindications
 * Immunity
+
+Might be able to do these through observations. 
