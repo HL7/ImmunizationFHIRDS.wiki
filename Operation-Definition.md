@@ -14,3 +14,8 @@ Parameters
 | IN | patient | 1..1 | [Patient](Patient-Resource) | Patient information (only gender and birthDate) | 
 | IN | immunization | 0..* | [Immunization](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunization.html) | Patient immunization history | 
 | OUT | recommendation | 1..1 | [Immunization Recommendation](http://build.fhir.org/ig/HL7/ImmunizationFHIRDS/cdsi-immunizationrecommendation.html)  | Patient immunization history
+
+### Suggested Additions
+
+* Contraindications
+* Immunity
