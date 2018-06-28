@@ -24,3 +24,5 @@ Parameters
 Might be able to do these through observations. 
 
 Here is a document of codes that HLN has put together. [Google Doc](https://docs.google.com/document/d/1xv9GWlYSbx5w42dh2ThlS5zNhfGjlJf0dwFy2MLYnrU/edit?usp=sharing)
+
+Here are the codes HLN currently uses: [Google Doc](https://docs.google.com/spreadsheets/d/1sQj73fp3HKvUFfkNUiDn578aHyhzuoPFI_BwQc-LtJU/edit?usp=sharing)
