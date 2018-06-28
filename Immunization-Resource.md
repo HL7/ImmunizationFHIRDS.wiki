@@ -8,4 +8,4 @@ This profile builds on [Immunization](http://hl7.org/fhir/STU3/immunization.html
 | expirationDate | Must be supported |
 | doseQuantity | Must be supported |
 | vaccinationProtocol | Must be supported |
-| vaccinationProtocol . doseStatusReason | Must be supported |
+| vaccinationProtocol.doseStatusReason | Must be supported |
